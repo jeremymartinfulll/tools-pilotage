@@ -1,4 +1,23 @@
 {
   "name": "tools-pilotage",
-  "packageManager": "yarn@4.9.1"
+  "version": "0.1.0",
+  "description": "Boîte à outils utilitaires pour le projet Pilotage",
+  "private": true,
+  "packageManager": "yarn@4.9.1",
+  "scripts": {
+    "OSHealthCheck": "ts-node src/tools/OSHealthCheck/index.ts",
+    "removeCompany": "ts-node src/tools/removeCompany/index.ts",
+    "failHistory": "ts-node src/tools/failHistory/index.ts",
+    "restoreCompany": "ts-node src/tools/restoreCompany/index.ts",
+    "csvExport": "ts-node src/tools/CSVCompanyError/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@opensearch-project/opensearch": "^3.5.1",
+    "dotenv": "^16.4.5"
+  }
 }
